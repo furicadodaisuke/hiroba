@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24",
+ "checked": "2026-12-25",
  "events": [
   {
    "title": "コーヒーフェスティバル in 鉄道と水のまち米原",
@@ -481,6 +481,123 @@
    "dead": "",
    "detail": "ふだんは予約制の公園を、予約なしで使える。",
    "url": "https://www.city.maibara.lg.jp/soshiki/matiseibi/toshi_keikaku/kouen/24557.html"
+  },
+  {
+   "title": "献血",
+   "org": "米原市 健康づくり課",
+   "by": "m",
+   "cat": "w",
+   "date": "2026-12-28",
+   "end": "",
+   "time": "10:00〜12:30、13:30〜15:30",
+   "place": "市役所本庁舎",
+   "dead": "",
+   "detail": "運転免許証などの本人確認書類を持参。",
+   "url": "https://www.city.maibara.lg.jp/kenko/kenko/shinryo/20662.html"
+  },
+  {
+   "title": "献血",
+   "org": "米原市 健康づくり課",
+   "by": "m",
+   "cat": "w",
+   "date": "2027-03-26",
+   "end": "",
+   "time": "10:00〜12:30、13:30〜15:30",
+   "place": "市役所本庁舎",
+   "dead": "",
+   "detail": "運転免許証などの本人確認書類を持参。",
+   "url": "https://www.city.maibara.lg.jp/kenko/kenko/shinryo/20662.html"
+  },
+  {
+   "title": "こども食堂交流会",
+   "org": "米原市社会福祉協議会",
+   "by": "g",
+   "cat": "kw",
+   "date": "2027-01-21",
+   "end": "",
+   "time": "9:30〜11:30",
+   "place": "高溝自治会館（高溝77）",
+   "dead": "2027-01-14",
+   "detail": "市内でこども食堂を運営している人、始めたい人が対象。活動の紹介や悩みの共有。無料。申込は電話0749-54-3100。",
+   "url": "https://maibara-shakyo.or.jp/news/3604/"
+  },
+  {
+   "title": "邦楽専門実演家養成事業 演奏会",
+   "org": "",
+   "by": "t",
+   "cat": "b",
+   "date": "2027-02-07",
+   "end": "",
+   "time": "14:00〜16:00",
+   "place": "文化産業交流会館",
+   "dead": "",
+   "detail": "若手の演奏家による和楽器の合奏。500円。6歳以上。",
+   "url": "https://ekitan.com/event/evid-beb0978582bff7c9fd121ab98b563b50"
+  },
+  {
+   "title": "びわ湖ミュージックコネクトVol.6 竹林秀憲 フルートリサイタル",
+   "org": "",
+   "by": "t",
+   "cat": "b",
+   "date": "2027-02-14",
+   "end": "",
+   "time": "14:00から",
+   "place": "文化産業交流会館",
+   "dead": "",
+   "detail": "フルートとピアノの演奏会。一般3,000円、24歳以下1,500円。",
+   "url": "https://ekitan.com/event/evid-b4b6f1ee2944ecff8f383aee92d50439"
+  },
+  {
+   "title": "ブラザーズ5 アコースティックライブ",
+   "org": "",
+   "by": "t",
+   "cat": "b",
+   "date": "2027-02-21",
+   "end": "",
+   "time": "15:30から",
+   "place": "文化産業交流会館",
+   "dead": "",
+   "detail": "一般5,500円。6歳以上。",
+   "url": "https://ekitan.com/event/evid-fb45606efa1f81e8c7d195742bab7627"
+  },
+  {
+   "title": "びわ湖ミュージックフォレスト2026 File4",
+   "org": "",
+   "by": "t",
+   "cat": "b",
+   "date": "2027-02-23",
+   "end": "",
+   "time": "14:00から",
+   "place": "文化産業交流会館",
+   "dead": "",
+   "detail": "管楽器4種とピアノの演奏会。一般2,000円、24歳以下1,000円。",
+   "url": "https://ekitan.com/event/evid-0f20a2edd2d0af48ffdfcf86e192292b"
+  },
+  {
+   "title": "まいばらチャレンジカップ2027（市民スキー大会）",
+   "org": "米原市スポーツ協会",
+   "by": "g",
+   "cat": "s",
+   "date": "2027-02-23",
+   "end": "",
+   "time": "受付10:30、開会式11:00、競技12:00から",
+   "place": "グランスノー奥伊吹",
+   "dead": "2027-02-16",
+   "detail": "市内在住・在勤の人、市内の小学生〜高校生など。無料、駐車場代とリフト代は自己負担。雪の状況で中止あり。",
+   "url": "https://www.city.maibara.lg.jp/kanko/sport/supotuibento/sukiitaikai/21788.html"
+  },
+  {
+   "title": "親子で楽しむデジタルアトラクション Asobeats♪ THE GALAXY",
+   "org": "",
+   "by": "t",
+   "cat": "k",
+   "date": "2027-03-13",
+   "end": "2027-03-14",
+   "time": "10:30〜12:00、13:30〜15:00（入替制）",
+   "place": "文化産業交流会館",
+   "dead": "",
+   "detail": "500円（3歳以上）。小学3年生以下は保護者同伴。",
+   "url": "https://ekitan.com/event/evid-0c8f848c7d2320c30619e91288615c47"
   }
  ],
  "recurring": [
