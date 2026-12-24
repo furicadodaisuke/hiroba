@@ -1,0 +1,75 @@
+{
+ "generated": "2026-12-24 12:31",
+ "today": "2026-12-24",
+ "pages": 6661,
+ "scanned": 1660,
+ "events": [
+  {
+   "date": "2027-01-19",
+   "time": "18:00",
+   "name": "米原市部活動地域展開検討委員会",
+   "place": "本庁舎3階 会議室3－A",
+   "agenda": "",
+   "bocho": "公開（原則）／傍聴を希望される方は、会議の開始15分前までに、直接会場までお越しください。",
+   "dept": "学校教育課（0749-53-5152）",
+   "url": "https://www.city.maibara.lg.jp/soshiki/kyoiku/kyoiku/bukatudounotiikitenkaitiikirennkei/21141.html",
+   "kind": "審議会等",
+   "new": false,
+   "date_label": "令和9年1月19日（火）"
+  },
+  {
+   "date": "2027-01-20",
+   "time": "15:30",
+   "name": "令和9年第1回定例教育委員会",
+   "place": "本庁舎 コンベンションホール",
+   "agenda": "",
+   "bocho": "公開（原則）／傍聴を希望される人は、教育委員会当日の開会10分前までに会場にお越しください。",
+   "dept": "教育総務課（0749-53-5151）",
+   "url": "https://www.city.maibara.lg.jp/soshiki/kyoiku/kyoiku_somu/iinkai/2350.html",
+   "kind": "審議会等",
+   "new": false,
+   "date_label": "令和9年1月20日（水）"
+  },
+  {
+   "date": "2027-02-10",
+   "time": "15:30",
+   "name": "令和9年第2回定例教育委員会",
+   "place": "本庁舎 コンベンションホール",
+   "agenda": "",
+   "bocho": "公開（原則）／傍聴を希望される人は、教育委員会当日の開会10分前までに会場にお越しください。",
+   "dept": "教育総務課（0749-53-5151）",
+   "url": "https://www.city.maibara.lg.jp/soshiki/kyoiku/kyoiku_somu/iinkai/2350.html",
+   "kind": "審議会等",
+   "new": true,
+   "date_label": "令和9年2月10日（水）"
+  }
+ ],
+ "pubcomments": [
+  {
+   "name": "パブリックコメント",
+   "title": "パブリックコメント",
+   "start": "2026-12-10",
+   "end": "2027-01-07",
+   "dept": "広報秘書課（広報広聴・統計等）（0749-53-5163）",
+   "url": "https://www.city.maibara.lg.jp/shisei/plan/public_comment/10548.html",
+   "kind": "パブリックコメント",
+   "new": false,
+   "period_label": "12月10日（木）〜令和9年1月7日（木）",
+   "days_left": 14,
+   "upcoming": false
+  },
+  {
+   "name": "米原市教育大綱(案) 第4期米原市教育振興基本計画(案)",
+   "title": "米原市教育大綱(案) 第4期米原市教育振興基本計画(案)のパブリックコメント(市民意見)を募集します",
+   "start": "2026-12-10",
+   "end": "2027-01-07",
+   "dept": "教育総務課（0749-53-5151）",
+   "url": "https://www.city.maibara.lg.jp/shisei/plan/public_comment/24579.html",
+   "kind": "パブリックコメント",
+   "new": false,
+   "period_label": "12月10日（木）〜令和9年1月7日（木）",
+   "days_left": 14,
+   "upcoming": false
+  }
+ ]
+}
