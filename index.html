@@ -145,7 +145,7 @@ const z=n=>String(n).padStart(2,'0'),iso=d=>`${d.getFullYear()}-${z(d.getMonth()
 const tags=c=>'<div class="tags">'+[...c].filter(x=>C[x]).map(x=>`<span style="--c:${C[x][1]}">${C[x][0]}</span>`).join('')+'</div>';
 const lk=(u,t='元の情報')=>/^https:\/\//.test(u||'')?`<a href="${E(u)}" target="_blank" rel="noopener">${E(t)}</a>`:'';
 // フォームから届き、公開にした情報。INTAKEはウェブアプリ、FORMはフォームのアドレス（空なら使わない）
-const INTAKE='',FORM='';
+const INTAKE='https://script.google.com/macros/s/AKfycbyFFWTmSzDWz_NKYd8cCU3EiLmYZDJaG0zPKOz1gU-lU3M8ihKRGSxXQrP7FCiIRWLzZQ/exec',FORM='https://docs.google.com/forms/d/e/1FAIpQLSeRVGQzoIQowGLaHY7U8FU7JjQy8lgK9_VDRnowfDwPmtlB3Q/viewform';
 let pub=[],cat='',vcat='',day='',m=new Date();m.setDate(1);
 const chips=(el,cur,set)=>{$(el).innerHTML=[['','すべて'],...Object.entries(C).map(([k,v])=>[k,v[0]])].map(([k,t])=>`<button aria-pressed="${k===cur}" data-k="${k}">${t}</button>`).join('');$(el).onclick=e=>{const b=e.target.closest('button');if(b)set(b.dataset.k)}};
 function groups(){chips('cats',cat,k=>{cat=k;groups()});const q=$('q').value.trim().toLowerCase(),a=$('area').value;
