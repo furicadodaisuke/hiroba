@@ -134,10 +134,7 @@ const G=[
 ['米原市シルバー人材センター','wc','市全域','60歳以上の会員が活動。坂田駅横で「田んぼっ湖カフェ」も運営。','カフェは10:00〜15:00、水曜休み',{HP:'https://webc.sjc.ne.jp/maibara/index',出典:N+'n251b26fa23dd'}]
 ].map(([n,c,a,t,w,l,o])=>({n,c,a,t,w,l,o}));
 let EV=[],R=[],ed=null,eerr=false,eb='',ec='';const BY={g:'市民団体・社協',m:'市・公共施設',t:'観光・民間'};
-const V=[
-{title:'第1回ガチャロゲ 近江鉄道ラウンドの運営',org:'一般社団法人ITADAKI',cat:'c',date:'2027-03-07',time:'7:30〜17:30ごろ',place:'米原市役所コンベンションホール',dead:'2027-02-21',detail:'16歳以上、15名。準備、受付、アプリの説明など。交通費は自己負担、食事あり。',url:'https://activo.jp/articles/130935'},
-{title:'ワールドマスターズゲームズ2027関西 通訳ボランティア',org:'米原市 スポーツ推進課',cat:'s',dead:'2027-02-26',detail:'英語などで日常会話ができる15歳以上。受付、案内、会場整理など。無償、交通費は自己負担、昼食あり。',url:'https://www.city.maibara.lg.jp/soshiki/kyoiku/shogai/wmg/oshirase/23829.html'},
-{title:'森林保全や自然農を学びたい人',org:'MAGATANIA CLUB',cat:'n',place:'曲谷',detail:'随時募集。「滝普請」に参加する企業も年1〜2回募集。',url:N+'n5dcb1eaca92b'}];
+let V=[],vd=null,verr=false;
 
 // 相談にのる人: n名前, i頭文字, t肩書き, m紹介（段落）, tel, mail, l[表示, URL]
 const PEOPLE=[{n:'ふりかど大祐',i:'ふ',t:'米原市議会議員',tel:'090-6917-7319',mail:'furicadodaisuke@gmail.com',
@@ -169,7 +166,8 @@ $('eby').onclick=e=>{const b=e.target.closest('button');if(b){eb=b.dataset.k;day
 fetch('events.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{ed=j;EV=j.events;R=j.recurring;events()}).catch(()=>{eerr=true;events()});
 $('pm').onclick=()=>{m.setMonth(m.getMonth()-1);events()};$('nm').onclick=()=>{m.setMonth(m.getMonth()+1);events()};
 function vols(){chips('vcats',vcat,k=>{vcat=k;vols()});const r=[...pub.filter(p=>p.kind==='volunteer'),...V].filter(v=>(v.dead||v.end||v.date||'9')>=now()&&(!vcat||v.cat===vcat));
- $('vlist').innerHTML=r.map(v=>`<article class="it">${tags(v.cat)}<h3>${E(v.title)}</h3><p><b>${E(v.org)}</b></p>${v.date?`<p>${md(v.date)} ${E(v.time)}</p>`:''}${v.place?`<p class="sub">${E(v.place)}</p>`:''}<p>${E(v.detail)}</p>${v.dead?`<p class="old">応募締切 ${md(v.dead)}</p>`:''}<div class="links">${lk(v.url,/pdf$/.test(v.url)?'案内PDF':'元の情報')}</div></article>`).join('')||'<p>この分野の募集はありません。</p>'}
+ $('vlist').innerHTML=r.map(v=>`<article class="it">${tags(v.cat)}<h3>${E(v.title)}</h3><p><b>${E(v.org)}</b></p>${v.date?`<p>${md(v.date)} ${E(v.time)}</p>`:''}${v.place?`<p class="sub">${E(v.place)}</p>`:''}<p>${E(v.detail)}</p>${v.dead?`<p class="old">応募締切 ${md(v.dead)}</p>`:''}<div class="links">${lk(v.url,/pdf$/.test(v.url)?'案内PDF':'元の情報')}</div></article>`).join('')||(verr?'<p>読み込めませんでした。ページを開き直してください。</p>':vd?'<p>この分野の募集はありません。</p>':'<p>読み込んでいます…</p>')}
+fetch('volunteer.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{vd=j;V=j.volunteers;vols()}).catch(()=>{verr=true;vols()});
 const all=()=>{groups();events();vols()};
 let gd=null,gerr=false,ga='',gc='';const AR={s:'滋賀・近畿',z:'全国'};
 function grants(){const t=now();chips('gcats',gc,k=>{gc=k;grants()});$('garea').innerHTML=[['','地域すべて'],...Object.entries(AR)].map(([k,v])=>`<button aria-pressed="${k===ga}" data-k="${k}">${v}</button>`).join('');
