@@ -18,7 +18,7 @@ button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;mi
 input,select,textarea{width:100%;min-height:44px;background:var(--bg);border:1.5px solid var(--sub);border-radius:10px;padding:8px 12px}
 :focus-visible{outline:3px solid var(--red);outline-offset:2px}.main{background:var(--green);color:var(--on)}.sub{color:var(--sub);font-size:14px}[hidden]{display:none!important}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style><style>.embed nav{position:static!important}</style></head><body>
+</style><style>.fbtn{display:inline-block;background:var(--green);color:var(--on);text-decoration:none;padding:12px 26px;border-radius:26px}.embed nav{position:static!important}</style></head><body>
 <style>
 header{background:var(--sky);position:relative;overflow:hidden}header .w{padding-top:26px}
 h1{font-size:clamp(32px,8vw,52px);font-weight:900;line-height:1.1}header p{margin-top:8px;font-weight:700}header svg{display:block;width:100%;height:clamp(150px,24vw,270px);margin-top:4px}
@@ -96,7 +96,8 @@ footer{background:var(--green);color:var(--on);padding:28px 0 44px}footer a{colo
 <div class="note"><p><b>ボランティアの紹介や保険のこと</b> 米原市ボランティアセンター（0749-54-3100）でも相談できます。平日8:30〜17:30。</p></div></section>
 
 <section id="v-send" hidden><h2>情報をお寄せください</h2>
-<p>団体の紹介、イベント、ボランティア募集を、メールか電話で受け付けています。内容を確認してから載せます。</p>
+<p>団体の紹介、イベント、ボランティア募集を受け付けています。内容を確認してから載せます。</p>
+<div id="formbox" hidden style="margin-top:16px"><a id="formlink" class="fbtn" target="_blank" rel="noopener">フォームで送る</a><p class="sub" style="margin-top:8px">連絡先はページに載りません。メールや電話でも受け付けています。</p></div>
 <article class="pp"><span aria-hidden="true">ふ</span><div><h3>ふりかど大祐</h3><p>メール <a class="ml" href="mailto:furicadodaisuke@gmail.com?subject=%E3%81%BE%E3%81%84%E3%81%B0%E3%82%89%E6%B4%BB%E5%8B%95%E3%81%B2%E3%82%8D%E3%81%B0%E3%81%B8%E3%81%AE%E6%83%85%E5%A0%B1">furicadodaisuke@gmail.com</a></p><p>電話 <a href="tel:090-6917-7319">090-6917-7319</a></p></div></article>
 <h3 style="margin-top:28px">書いてほしいこと</h3>
 <ul class="about"><li>団体名と、確認のための連絡先（連絡先は載せません）</li><li>イベントは、名前、日時、場所、参加費、申込方法</li><li>ボランティア募集は、内容、日時、対象、締切</li><li>SNSの投稿やホームページがあれば、そのURL</li></ul>
@@ -143,7 +144,9 @@ const PEOPLE=[{n:'ふりかど大祐',i:'ふ',t:'米原市議会議員',tel:'090
 const z=n=>String(n).padStart(2,'0'),iso=d=>`${d.getFullYear()}-${z(d.getMonth()+1)}-${z(d.getDate())}`,D=s=>new Date(s+'T00:00'),W='日月火水木金土',now=()=>iso(new Date()),md=s=>{const d=D(s);return `${d.getMonth()+1}月${d.getDate()}日（${W[d.getDay()]}）`};
 const tags=c=>'<div class="tags">'+[...c].filter(x=>C[x]).map(x=>`<span style="--c:${C[x][1]}">${C[x][0]}</span>`).join('')+'</div>';
 const lk=(u,t='元の情報')=>/^https:\/\//.test(u||'')?`<a href="${E(u)}" target="_blank" rel="noopener">${E(t)}</a>`:'';
-const pub=[];let cat='',vcat='',day='',m=new Date();m.setDate(1);
+// フォームから届き、公開にした情報。INTAKEはウェブアプリ、FORMはフォームのアドレス（空なら使わない）
+const INTAKE='',FORM='';
+let pub=[],cat='',vcat='',day='',m=new Date();m.setDate(1);
 const chips=(el,cur,set)=>{$(el).innerHTML=[['','すべて'],...Object.entries(C).map(([k,v])=>[k,v[0]])].map(([k,t])=>`<button aria-pressed="${k===cur}" data-k="${k}">${t}</button>`).join('');$(el).onclick=e=>{const b=e.target.closest('button');if(b)set(b.dataset.k)}};
 function groups(){chips('cats',cat,k=>{cat=k;groups()});const q=$('q').value.trim().toLowerCase(),a=$('area').value;
  const all=[...pub.filter(p=>p.kind==='group').map(p=>({n:p.title,c:p.cat,a:'市全域',t:p.detail,w:p.place,l:{リンク:p.url}})),...G];
@@ -189,6 +192,9 @@ fetch('civic.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{civic=j
 function go(){let h=location.hash.slice(1);if(!$('v-'+h))h='groups';const cv=h==='meetings'||h==='comments';document.body.classList.toggle('civ',cv);[['s1',!cv],['s2',cv]].forEach(([i,on])=>on?$(i).setAttribute('aria-current','true'):$(i).removeAttribute('aria-current'));$('lead').textContent=cv?'市の会議の傍聴と、市への意見の出し方':'米原の市民活動、イベント、ボランティア、助成金の一覧';document.querySelectorAll('main>section').forEach(s=>s.hidden=s.id!=='v-'+h);document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))}
 $('nav').addEventListener('click',e=>{const a=e.target.closest('a');if(a){e.preventDefault();location.hash=a.hash;go();if(document.querySelector('nav').getBoundingClientRect().top<=0)scrollTo(0,document.querySelector('main').offsetTop-62)}});addEventListener('hashchange',()=>{go();const t=document.querySelector('main').offsetTop-62;if(scrollY>t)scrollTo(0,t)});
 $('q').oninput=$('area').onchange=groups;
+const D8=/^\d{4}-\d\d-\d\d$/,FY=d=>+d.slice(0,4)-(d.slice(5,7)<'04');
+if(FORM){$('formbox').hidden=false;$('formlink').href=FORM}
+if(INTAKE)fetch(INTAKE).then(r=>r.json()).then(j=>{pub=j.items.map(p=>{for(const k of['date','end','dead'])if(!D8.test(p[k]))p[k]='';return p}).filter(p=>p.title&&C[p.cat]&&(p.kind!=='volunteer'||FY(p.at)===FY(now())));all()}).catch(()=>{});
 $('people').innerHTML=PEOPLE.map(p=>`<article class="pp"><span aria-hidden="true">${E(p.i)}</span><div><h3>${E(p.n)}</h3><p class="sub">${E(p.t)}</p>${p.m.map(x=>`<p>${E(x)}</p>`).join('')}${p.tel?`<p>電話 <a href="tel:${E(p.tel)}">${E(p.tel)}</a></p>`:''}${p.mail?`<p>メール <a class="ml" href="mailto:${E(p.mail)}">${E(p.mail)}</a></p>`:''}<div class="links">${p.l.map(([k,u])=>lk(u,k)).join('')}</div></div></article>`).join('');
 grants();civ();all();go();
 }
