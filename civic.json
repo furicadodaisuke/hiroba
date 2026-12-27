@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-25 05:22",
- "today": "2026-12-25",
- "pages": 6664,
- "scanned": 1663,
+ "generated": "2026-12-28 05:11",
+ "today": "2026-12-28",
+ "pages": 6665,
+ "scanned": 1211,
  "events": [
   {
    "date": "2027-01-19",
@@ -55,7 +55,7 @@
    "kind": "パブリックコメント",
    "new": false,
    "period_label": "12月10日（木）〜令和9年1月7日（木）",
-   "days_left": 13,
+   "days_left": 10,
    "upcoming": false
   },
   {
@@ -68,7 +68,7 @@
    "kind": "パブリックコメント",
    "new": false,
    "period_label": "12月10日（木）〜令和9年1月7日（木）",
-   "days_left": 13,
+   "days_left": 10,
    "upcoming": false
   }
  ]
