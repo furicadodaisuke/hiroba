@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28",
+ "checked": "2027-01-01",
  "events": [
   {
    "title": "おはなし会（近江図書館）",
@@ -448,19 +448,6 @@
    "org": "米原市 健康づくり課",
    "by": "m",
    "cat": "w",
-   "date": "2026-12-28",
-   "end": "",
-   "time": "10:00〜12:30、13:30〜15:30",
-   "place": "市役所本庁舎",
-   "dead": "",
-   "detail": "運転免許証などの本人確認書類を持参。",
-   "url": "https://www.city.maibara.lg.jp/kenko/kenko/shinryo/20662.html"
-  },
-  {
-   "title": "献血",
-   "org": "米原市 健康づくり課",
-   "by": "m",
-   "cat": "w",
    "date": "2027-03-26",
    "end": "",
    "time": "10:00〜12:30、13:30〜15:30",
@@ -559,6 +546,45 @@
    "dead": "",
    "detail": "500円（3歳以上）。小学3年生以下は保護者同伴。",
    "url": "https://ekitan.com/event/evid-0c8f848c7d2320c30619e91288615c47"
+  },
+  {
+   "title": "井之口豊年太鼓踊",
+   "org": "地域の祭り",
+   "by": "g",
+   "cat": "b",
+   "date": "2027-08-15",
+   "end": "",
+   "time": "10:00〜12:00",
+   "place": "井之口会館から若宮八幡神社",
+   "dead": "",
+   "detail": "毎年この日の行事。2027年の実施は確認が必要。2024年は11月に延期された。",
+   "url": "https://www.biwako-visitors.jp/event/detail/16460/"
+  },
+  {
+   "title": "清滝大松明",
+   "org": "地域の祭り",
+   "by": "g",
+   "cat": "b",
+   "date": "2027-08-15",
+   "end": "",
+   "time": "16:30に山頂へ出発",
+   "place": "清滝山",
+   "dead": "",
+   "detail": "毎年この日の行事。2027年の実施は確認が必要。8月14・15日は関係者以外の入山を控える。",
+   "url": "https://www.biwako-visitors.jp/event/detail/291/"
+  },
+  {
+   "title": "上丹生地蔵盆",
+   "org": "地域の祭り",
+   "by": "g",
+   "cat": "b",
+   "date": "2027-08-22",
+   "end": "2027-08-23",
+   "time": "19:00〜21:00ごろ",
+   "place": "上丹生の丹生川沿い",
+   "dead": "",
+   "detail": "毎年この日の行事。2027年の実施は確認が必要。雨天中止。",
+   "url": "https://www.biwako-visitors.jp/event/detail/16461/"
   }
  ],
  "recurring": [
