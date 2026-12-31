@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-28 05:11",
- "today": "2026-12-28",
- "pages": 6665,
- "scanned": 1211,
+ "generated": "2027-01-01 05:19",
+ "today": "2027-01-01",
+ "pages": 6657,
+ "scanned": 1198,
  "events": [
   {
    "date": "2027-01-19",
@@ -15,7 +15,7 @@
    "url": "https://www.city.maibara.lg.jp/soshiki/kyoiku/kyoiku/bukatudounotiikitenkaitiikirennkei/21141.html",
    "kind": "審議会等",
    "new": false,
-   "date_label": "令和9年1月19日（火）"
+   "date_label": "1月19日（火）"
   },
   {
    "date": "2027-01-20",
@@ -28,7 +28,7 @@
    "url": "https://www.city.maibara.lg.jp/soshiki/kyoiku/kyoiku_somu/iinkai/2350.html",
    "kind": "審議会等",
    "new": false,
-   "date_label": "令和9年1月20日（水）"
+   "date_label": "1月20日（水）"
   },
   {
    "date": "2027-02-10",
@@ -41,7 +41,7 @@
    "url": "https://www.city.maibara.lg.jp/soshiki/kyoiku/kyoiku_somu/iinkai/2350.html",
    "kind": "審議会等",
    "new": false,
-   "date_label": "令和9年2月10日（水）"
+   "date_label": "2月10日（水）"
   }
  ],
  "pubcomments": [
@@ -54,8 +54,8 @@
    "url": "https://www.city.maibara.lg.jp/shisei/plan/public_comment/10548.html",
    "kind": "パブリックコメント",
    "new": false,
-   "period_label": "12月10日（木）〜令和9年1月7日（木）",
-   "days_left": 10,
+   "period_label": "令和8年12月10日（木）〜1月7日（木）",
+   "days_left": 6,
    "upcoming": false
   },
   {
@@ -67,8 +67,8 @@
    "url": "https://www.city.maibara.lg.jp/shisei/plan/public_comment/24579.html",
    "kind": "パブリックコメント",
    "new": false,
-   "period_label": "12月10日（木）〜令和9年1月7日（木）",
-   "days_left": 10,
+   "period_label": "令和8年12月10日（木）〜1月7日（木）",
+   "days_left": 6,
    "upcoming": false
   }
  ]
